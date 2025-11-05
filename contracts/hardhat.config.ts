@@ -12,6 +12,7 @@ import "solidity-coverage";
 // Run 'npx hardhat vars setup' to see the list of variables that need to be set
 
 // Support environment variables for PowerShell ($env:VAR) and standard env vars
+// Configuration supports both development and production environments
 const MNEMONIC: string = process.env.MNEMONIC || vars.get("MNEMONIC", "test test test test test test test test test test test junk");
 const INFURA_API_KEY: string = vars.get("INFURA_API_KEY", "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz");
 const SEPOLIA_RPC_URL: string | undefined = process.env.SEPOLIA_RPC_URL;
