@@ -89,6 +89,8 @@ export const SignatureArtDemo = () => {
     }
   };
 
+  // Render art preview with decrypted parameters
+
   const renderArtPreview = (params: { colorR: bigint | string; colorG: bigint | string; colorB: bigint | string; angle: bigint | string; density: bigint | string; pattern: bigint | string }) => {
     const r = Number(params.colorR);
     const g = Number(params.colorG);
