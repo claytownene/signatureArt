@@ -100,6 +100,7 @@ contract SignatureArt is ZamaEthereumConfig, ERC721URIStorage, Ownable {
     function _generateArtParams(euint32 encSig) internal returns (ArtParams memory params) {
         // Use FHE operations to compute art parameters from encrypted signature
         // These operations preserve privacy while generating unique art
+        // All computations are performed on encrypted data without decryption
         
         // Generate random components for color variation
         euint32 random1 = FHE.randEuint32();
