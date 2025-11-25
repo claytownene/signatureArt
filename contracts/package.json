@@ -11,9 +11,6 @@
     "@fhevm/solidity": "^0.9.1",
     "@openzeppelin/contracts": "^5.0.0"
   },
-  "resolutions": {
-    "@fhevm/solidity": "^0.9.1"
-  },
   "devDependencies": {
     "@fhevm/hardhat-plugin": "^0.3.0-1",
     "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
